@@ -1064,9 +1064,7 @@ async def server_lifespan(server: FastMCP) -> AsyncIterator[dict]:
             _global_connection = None
         logger.info("PyMOL MCP server shut down.")
 
-mcp = FastMCP("PyMOLMCPServer",
-              description="PyMOL integration with advanced command parsing",
-              lifespan=server_lifespan)
+mcp = FastMCP("PyMOLMCPServer", lifespan=server_lifespan)
 
 ##############################################################################
 # MCP TOOL: parse_and_execute

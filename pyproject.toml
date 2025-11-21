@@ -1,5 +1,5 @@
 [project]
-name = "mcp-rosetta"
+name = "iflow-mcp_pymol-mcp"
 version = "0.1.0"
 description = "A simple CLI chatbot using the Model Context Protocol (MCP)"
 readme = "README.md"
@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-simple-chatbot = "mcp_simple_chatbot.client:main"
+pymol-mcp = "pymol_mcp_server:main"
 
 [build-system]
 requires = ["hatchling"]
